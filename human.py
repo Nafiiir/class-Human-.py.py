@@ -55,10 +55,6 @@ class Tacos:
         return f"Tacos: {', '.join(self.meats)}"
 
 
-# ======================
-# INTERACTIVE PROGRAM (QUESTIONS)
-# ======================
-
 if __name__ == "__main__":
     human = Human("Hobie", 21, ["chicken", "beef", "merguez"])
     cat = Cat("Milo")
